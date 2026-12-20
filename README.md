@@ -7,7 +7,7 @@ APK **release firmado** de JARVIS ES (adaptación al español de JARVIS v3.2.0),
 - **APK (release firmado):** [jarvis-es-development-arm64-release.apk](https://github.com/Colding69/jarvis-es-android/releases/download/v3.2.0-es/jarvis-es-development-arm64-release.apk)
 - **Repositorio:** https://github.com/Colding69/jarvis-es-android
 - **Suma SHA-256:**
-  `b1160abc95a7c73ede8946be76433e7e68b85fd99a9e12c7db6e40d27dd7a68e`
+  `3186db94e1bc68415e898485dd17b3cd5f584a156572f0003ece84a48b5b5827`
 
 ## Datos del APK
 
@@ -16,7 +16,7 @@ APK **release firmado** de JARVIS ES (adaptación al español de JARVIS v3.2.0),
 | Archivo | `jarvis-es-development-arm64-release.apk` |
 | Tamaño | 56.804.317 bytes (55 MiB) |
 | Paquete | `com.jarvis.es.dev` |
-| Versión | 3.2.0 (versionCode 3020004) |
+| Versión | 3.2.0 (versionCode 3020005) |
 | Android mínimo | 7.0 (API 24) |
 | Android objetivo | 16 (API 36) |
 | ABI incluida | Solo `arm64-v8a` |
@@ -41,13 +41,14 @@ Verificado offline con `apksigner verify` (v2 válido, no debuggable), `zipalign
 - **Orquestador** con cola de tareas, cancelación por voz/texto, progreso hablado y aclaraciones de contactos.
 - **Confirmaciones solo para pagos y acciones peligrosas**; mensajes, llamadas, búsquedas y archivos rutinarios se ejecutan directamente.
 - **Envío de imágenes** por lotes (máximo 5), cantidad exacta solicitada, búsqueda Openverse, deduplicación dHash y auto-envío en WhatsApp mediante Accesibilidad cuando está disponible.
+- **Acceso a notificaciones opcional:** en el onboarding se puede omitir igual que Accesibilidad; JARVIS funciona sin él (no podrá leer notificaciones).
 - **Modo lite** para dispositivos de gama baja y nuevo logo.
 
 ## Limitaciones conocidas
 
 - Requiere conexión a internet para voz en la nube y proveedores de IA.
 - El detector acústico de wake word usa el modelo inglés `hey_jarvis.onnx`; el saludo «Oye/Hola/Hey Jarvis» se acepta por transcripción, pero el despertar acústico en español no está verificado.
-- El auto-envío de imágenes en WhatsApp necesita el permiso de Accesibilidad; sin él, la imagen queda adjunta y la app avisa de que no se envió.
+- El auto-envío de imágenes en WhatsApp necesita el permiso de Accesibilidad; sin él, la imagen queda adjunta y la app avisa de que no se envió. El acceso a notificaciones es opcional y puede omitirse en el onboarding.
 - Las pruebas en dispositivo (robot flotante, permisos, TTS real, rendimiento en Tecno Spark Go 1 KL4 y DeepSeek real) quedan a cargo del usuario; la validación de este APK fue offline.
 - La clave de firma release no se publica en este repositorio.
 
@@ -55,5 +56,5 @@ Verificado offline con `apksigner verify` (v2 válido, no debuggable), `zipalign
 
 ```bash
 sha256sum jarvis-es-development-arm64-release.apk
-# Debe mostrar: b1160abc95a7c73ede8946be76433e7e68b85fd99a9e12c7db6e40d27dd7a68e
+# Debe mostrar: 3186db94e1bc68415e898485dd17b3cd5f584a156572f0003ece84a48b5b5827
 ```
