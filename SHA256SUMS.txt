@@ -1,1 +1,1 @@
-3186db94e1bc68415e898485dd17b3cd5f584a156572f0003ece84a48b5b5827  jarvis-es-development-arm64-release.apk
+0844207ec6e0fe9bd6b2f6c84e0eaf6be4ecee8101c43cd06e039b93cdc48a42  jarvis-es-development-arm64-release.apk

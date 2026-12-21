@@ -7,16 +7,16 @@ APK **release firmado** de JARVIS ES (adaptación al español de JARVIS v3.2.0),
 - **APK (release firmado):** [jarvis-es-development-arm64-release.apk](https://github.com/Colding69/jarvis-es-android/releases/download/v3.2.0-es/jarvis-es-development-arm64-release.apk)
 - **Repositorio:** https://github.com/Colding69/jarvis-es-android
 - **Suma SHA-256:**
-  `3186db94e1bc68415e898485dd17b3cd5f584a156572f0003ece84a48b5b5827`
+  `0844207ec6e0fe9bd6b2f6c84e0eaf6be4ecee8101c43cd06e039b93cdc48a42`
 
 ## Datos del APK
 
 | Campo | Valor |
 |---|---|
 | Archivo | `jarvis-es-development-arm64-release.apk` |
-| Tamaño | 56.804.317 bytes (55 MiB) |
+| Tamaño | 56.853.469 bytes (54,2 MiB) |
 | Paquete | `com.jarvis.es.dev` |
-| Versión | 3.2.0 (versionCode 3020005) |
+| Versión | 3.2.0 (versionCode 3020006) |
 | Android mínimo | 7.0 (API 24) |
 | Android objetivo | 16 (API 36) |
 | ABI incluida | Solo `arm64-v8a` |
@@ -30,19 +30,22 @@ Verificado offline con `apksigner verify` (v2 válido, no debuggable), `zipalign
 
 1. Descarga el APK en un teléfono Android arm64 (Android 7.0 o superior).
 2. Permite instalar aplicaciones desconocidas para el navegador o gestor de archivos y abre el APK.
-3. Concede los permisos que solicite el onboarding. Accesibilidad es opcional; el resto es necesario para el funcionamiento completo.
+3. Concede los permisos que solicite el onboarding. Accesibilidad y acceso a notificaciones son opcionales; el resto es necesario para el funcionamiento completo.
 4. Configura tu clave de DeepSeek en el onboarding o en Ajustes (se guarda en el almacén seguro de Android; nunca se incluye en la app).
 
 ## Funciones principales
 
 - **DeepSeek principal por defecto**, con Gemini, Vertex, Groq, OpenRouter, NVIDIA y Mistral disponibles.
-- **Interfaz y voz en español** (`es-CO`), TTS solo con voces españolas, lectura de dominios a 1.4× y sin leer URLs completas.
-- **Robot flotante persistente** sobre otras apps, arrastrable, con burbuja de estado, ocultación en pantalla completa/video y opción de pantalla de bloqueo (desactivada por defecto).
+- **Agente más directo:** comandos directos, palabras de unión y detección de complejidad/tarea de un paso en español; las lecturas simples omiten la revisión extra de finalización.
+- **Interfaz y voz en español** (`es-CO`), TTS solo con voces masculinas españolas (si no hay voz masculina disponible, no habla), lectura de dominios a 1.4× y sin leer URLs completas.
+- **Robot flotante persistente** sobre otras apps, arrastrable, con burbuja de estado; se oculta solo cuando JARVIS está delante o cuando la pantalla está bloqueada con la opción de bloqueo activa (desactivada por defecto).
 - **Orquestador** con cola de tareas, cancelación por voz/texto, progreso hablado y aclaraciones de contactos.
 - **Confirmaciones solo para pagos y acciones peligrosas**; mensajes, llamadas, búsquedas y archivos rutinarios se ejecutan directamente.
 - **Envío de imágenes** por lotes (máximo 5), cantidad exacta solicitada, búsqueda Openverse, deduplicación dHash y auto-envío en WhatsApp mediante Accesibilidad cuando está disponible.
-- **Acceso a notificaciones opcional:** en el onboarding se puede omitir igual que Accesibilidad; JARVIS funciona sin él (no podrá leer notificaciones).
-- **Modo lite** para dispositivos de gama baja y nuevo logo.
+- **Español total:** interfaz, documentación, notificaciones, errores, voz y textos nativos en español; los errores de cuota muestran la causa real (saldo DeepSeek) sin ruido de modelos gratuitos.
+- **Sin «Manos libres»:** interruptor eliminado de Ajustes ▸ Voz y forzado desactivado; los gestos y actividades se conservan.
+- **Accesibilidad y acceso a notificaciones opcionales:** ambos pueden omitirse en el onboarding; JARVIS funciona en segundo plano sin Accesibilidad.
+- **Modo lite** para dispositivos de gama baja y logo nuevo.
 
 ## Limitaciones conocidas
 
@@ -56,5 +59,5 @@ Verificado offline con `apksigner verify` (v2 válido, no debuggable), `zipalign
 
 ```bash
 sha256sum jarvis-es-development-arm64-release.apk
-# Debe mostrar: 3186db94e1bc68415e898485dd17b3cd5f584a156572f0003ece84a48b5b5827
+# Debe mostrar: 0844207ec6e0fe9bd6b2f6c84e0eaf6be4ecee8101c43cd06e039b93cdc48a42
 ```
