@@ -7,16 +7,16 @@ APK **release firmado** de JARVIS ES (adaptación al español de JARVIS v3.2.0),
 - **APK (release firmado):** [jarvis-es-development-arm64-release.apk](https://github.com/Colding69/jarvis-es-android/releases/download/v3.2.0-es/jarvis-es-development-arm64-release.apk)
 - **Repositorio:** https://github.com/Colding69/jarvis-es-android
 - **Suma SHA-256:**
-  `0844207ec6e0fe9bd6b2f6c84e0eaf6be4ecee8101c43cd06e039b93cdc48a42`
+  `6e5eb73fa448c8f7c204ad6e745cc21fd25693d84054f9e11efa31acc09d0cce`
 
 ## Datos del APK
 
 | Campo | Valor |
 |---|---|
 | Archivo | `jarvis-es-development-arm64-release.apk` |
-| Tamaño | 56.853.469 bytes (54,2 MiB) |
+| Tamaño | 56.902.621 bytes (54,3 MiB) |
 | Paquete | `com.jarvis.es.dev` |
-| Versión | 3.2.0 (versionCode 3020006) |
+| Versión | 3.2.0 (versionCode 3020007) |
 | Android mínimo | 7.0 (API 24) |
 | Android objetivo | 16 (API 36) |
 | ABI incluida | Solo `arm64-v8a` |
@@ -38,6 +38,7 @@ Verificado offline con `apksigner verify` (v2 válido, no debuggable), `zipalign
 - **DeepSeek principal por defecto**, con Gemini, Vertex, Groq, OpenRouter, NVIDIA y Mistral disponibles.
 - **Agente más directo:** comandos directos, palabras de unión y detección de complejidad/tarea de un paso en español; las lecturas simples omiten la revisión extra de finalización.
 - **Interfaz y voz en español** (`es-CO`), TTS solo con voces masculinas españolas (si no hay voz masculina disponible, no habla), lectura de dominios a 1.4× y sin leer URLs completas.
+- **Modo voz con DeepSeek:** la entrada de voz usa el reconocimiento nativo de Android si no hay clave de Groq/Vertex, así que funciona solo con la clave de DeepSeek; con Groq/Vertex sigue usando Whisper/Chirp.
 - **Robot flotante persistente** sobre otras apps, arrastrable, con burbuja de estado; se oculta solo cuando JARVIS está delante o cuando la pantalla está bloqueada con la opción de bloqueo activa (desactivada por defecto).
 - **Orquestador** con cola de tareas, cancelación por voz/texto, progreso hablado y aclaraciones de contactos.
 - **Confirmaciones solo para pagos y acciones peligrosas**; mensajes, llamadas, búsquedas y archivos rutinarios se ejecutan directamente.
@@ -59,5 +60,5 @@ Verificado offline con `apksigner verify` (v2 válido, no debuggable), `zipalign
 
 ```bash
 sha256sum jarvis-es-development-arm64-release.apk
-# Debe mostrar: 0844207ec6e0fe9bd6b2f6c84e0eaf6be4ecee8101c43cd06e039b93cdc48a42
+# Debe mostrar: 6e5eb73fa448c8f7c204ad6e745cc21fd25693d84054f9e11efa31acc09d0cce
 ```
