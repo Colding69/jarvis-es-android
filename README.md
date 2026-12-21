@@ -26,6 +26,29 @@ APK **release firmado** de JARVIS ES (adaptación al español de JARVIS v3.2.0),
 
 Verificado offline con `apksigner verify` (v2 válido, no debuggable), `zipalign -c` correcto y `aapt` (solo `arm64-v8a`). No se probó en un dispositivo físico.
 
+## Requisitos obligatorios para considerarse utilizable en Android
+
+Un APK solo puede presentarse como utilizable en Android si cumple todos los puntos de [REQUISITOS_ANDROID.md](REQUISITOS_ANDROID.md): compilación release arm64, firma release v2 con el certificado esperado, `zipalign` 4 y 16 KB, manifiesto sin `debuggable`/`testOnly`, integridad ZIP/CRC, descarga pública con SHA-256 coincidente y publicación coherente. También es obligatorio verificar la instalación y el arranque en un teléfono Android real (Android 7.0+, `arm64-v8a`, «instalar apps desconocidas» permitido).
+
+Antes de instalar, verifica que la descarga esté íntegra (un archivo con otro SHA-256 o con CRC incorrecto está corrupto: bórralo y descárgalo de nuevo):
+
+```bash
+sha256sum jarvis-es-development-arm64-release.apk
+# Debe mostrar: 6e5eb73fa448c8f7c204ad6e745cc21fd25693d84054f9e11efa31acc09d0cce
+unzip -t jarvis-es-development-arm64-release.apk | tail -n 1
+```
+
+Verificación completa con Android build-tools:
+
+```bash
+python3 verificar_apk_android.py \
+  --url https://github.com/Colding69/jarvis-es-android/releases/download/v3.2.0-es/jarvis-es-development-arm64-release.apk \
+  --sha256 6e5eb73fa448c8f7c204ad6e745cc21fd25693d84054f9e11efa31acc09d0cce \
+  --version-code 3020007
+```
+
+Estado build 3020007: requisitos 1 a 7 cumplidos y verificados sobre la URL pública; requisito 8 (instalación y arranque real) pendiente de confirmación del usuario.
+
 ## Instalación
 
 1. Descarga el APK en un teléfono Android arm64 (Android 7.0 o superior).
